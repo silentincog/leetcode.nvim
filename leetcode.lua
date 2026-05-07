@@ -21,8 +21,8 @@ return {
       return vim.tbl_extend("force",mapOpts,{desc=descOpt})
     end
 
-    vim.keymap.set('n' , prefix.."rq" , function() commands.q_run() end , mergedOpts("Run Solution") )
-    vim.keymap.set('n' , prefix.."sq" , function() commands.q_submit() end , mergedOpts("Submit Solution") )
+    vim.keymap.set('n' , prefix.."ru" , function() commands.q_run() end , mergedOpts("Run Solution") )
+    vim.keymap.set('n' , prefix.."su" , function() commands.q_submit() end , mergedOpts("Submit Solution") )
     vim.keymap.set('n' , prefix.."pi" , function() commands.info() end , mergedOpts("Get Problem Info") )
     vim.keymap.set('n' , prefix.."ph" , function() commands.hints() end , mergedOpts("Get Hints") )
     vim.keymap.set('n' , prefix.."cl" , function() commands.change_lang() end , mergedOpts("Change Language") )
